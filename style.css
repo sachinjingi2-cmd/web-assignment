@@ -1,0 +1,182 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+header {
+    background-color: #1f4e79;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    background-color: #222;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+.container,
+.home {
+    width: 80%;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+.home {
+    text-align: center;
+}
+
+h2 {
+    color: #1f4e79;
+    border-bottom: 2px solid #1f4e79;
+    padding-bottom: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+th,
+td {
+    border: 1px solid #999;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #1f4e79;
+    color: white;
+}
+
+.biodata th {
+    width: 30%;
+}
+
+li {
+    margin: 8px 0;
+}
+
+button {
+    background-color: #1f4e79;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #163a5c;
+}
+
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+/* My Creative CSS Modifications */
+
+/* Background Colour */
+body {
+    background-color: #e8f1ff;
+    color: #26334a;
+}
+
+/* Font Style and Size */
+body {
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+/* Header Colour */
+header {
+    background-color: #5b3f8c;
+    color: white;
+}
+
+header h1 {
+    font-size: 34px;
+    font-family: Georgia, serif;
+}
+
+/* Navigation Colour */
+nav {
+    background-color: #30204f;
+}
+
+nav a {
+    color: #ffffff;
+    font-size: 17px;
+}
+
+/* Heading Colour */
+h2 {
+    color: #5b3f8c;
+    font-size: 26px;
+}
+
+/* Paragraph Style */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Button Design */
+button {
+    background-color: #5b3f8c;
+    color: white;
+    font-size: 17px;
+    border-radius: 10px;
+    padding: 12px 25px;
+}
+
+button:hover {
+    background-color: #8b5fbf;
+}
+
+/* Navigation Hover */
+nav a:hover {
+    color: #ffd166;
+}
+
+/* Mobile Screen */
+@media screen and (max-width: 768px) {
+    main {
+        padding: 50px 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
